@@ -1,0 +1,28 @@
+
+
+[functions]
+ directory = "netlify/functions"
+ node_bundler = "esbuild"
+ included_files = ["netlify/lib/**"]
+#  external_node_modules = ["mongoose"]
+
+
+
+
+
+[[redirects]]
+  from = "/api/products"
+  to = "/.netlify/functions/products"
+  status = 200
+
+[[redirects]]
+  from = "/api/products/:id"
+  to = "/.netlify/functions/product-by-id/:id"
+  status = 200
+
+
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
