@@ -36,7 +36,6 @@ export const UpdateProduct = z.object({
 
 export function getId(event) {
   const qsId = event?.queryStringParameters?.id?.trim();
-  console.log(qsId)
   if (qsId) return qsId;
   const parts = (event.path || "").split("/").filter(Boolean);
   const last = parts[parts.length - 1];

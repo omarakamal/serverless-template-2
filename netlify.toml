@@ -20,9 +20,14 @@
   to = "/.netlify/functions/product-by-id/:id"
   status = 200
 
+[[redirects]]
+  from = "/test-db/:id"
+  to = "/.netlify/functions/test-db/:id"
+  status = 200
 
 
 [[redirects]]
   from = "/*"
   to = "/index.html"
   status = 200
+
